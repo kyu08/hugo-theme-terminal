@@ -8,7 +8,7 @@
 
 ---
 
-⚠️ The theme needs at least Hugo **Extended** v0.90.x.
+⚠️ The theme needs at least Hugo **Extended** v0.153.0.
 
 ---
 
@@ -94,7 +94,7 @@ You can also choose **one of the 3 possibilities** to install the theme:
 2. as a standalone local directory
 3. as a git submodule
 
-⚠️ The theme needs at least Hugo **Extended** v0.90.x.
+⚠️ The theme needs at least Hugo **Extended** v0.153.0.
 
 ### Install theme as Hugo Module
 
